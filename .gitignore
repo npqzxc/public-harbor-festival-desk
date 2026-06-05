@@ -1,3 +1,17 @@
 patch/*
 !patch/.gitkeep
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+.python-version
+.mypy_cache/
+.ruff_cache/
+data/*.sqlite3-shm
+data/*.sqlite3-wal
+data/*.sqlite3-journal
 .DS_Store
